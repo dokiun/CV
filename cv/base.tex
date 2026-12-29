@@ -1,0 +1,40 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=17mm]{geometry}
+\usepackage{fontspec,xcolor,hyperref}
+\setmainfont{Lato}
+\definecolor{accent}{HTML}{25389A}
+\definecolor{ink}{HTML}{16263B}
+\hypersetup{colorlinks,urlcolor=accent,pdfauthor={Julian Mateo Vargas Riveros},pdftitle={Julian Mateo Vargas Riveros | \area}}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\linespread{1.09}\selectfont\raggedright
+\newcommand{\seccion}[1]{\par\vspace{11pt}{\color{accent}\fontsize{13}{15}\selectfont\bfseries #1}\par\vspace{1pt}{\color{accent}\hrule height .55pt}\vspace{6pt}}
+\newcommand{\entrada}[3]{\textbf{#1}\hfill{\small\color{accent}#2}\par #3\par\vspace{6pt}}
+\newcommand{\planta}{\entrada{Diseño y montaje de una planta de peletizado}{GIA · UNAL}{Participé en el rediseño de una peletizadora de alimento para animales y en la adecuación del espacio de instalación en el Centro Agropecuario Marengo. Apoyé el análisis de potencia, el diseño eléctrico y el montaje de equipos.}}
+\newcommand{\herramental}{\entrada{Herramental para compactación de polvos metálicos}{\href{https://github.com/dokiun/TPM}{TPM · GitHub}}{Trabajé en el diseño de una matriz zunchada, punzones y mandril para fabricar bujes autolubricados. El proyecto fijó como objetivos una cadencia de 12 piezas por minuto y un factor de seguridad mínimo de 2 para la matriz.}}
+\newcommand{\aire}{\entrada{Diseño de ventilación y aire acondicionado}{\href{https://github.com/dokiun/AC---Documento}{HVAC · GitHub}}{Calculé cargas térmicas en CHVAC y dimensioné la red de ductos a partir de los caudales y las pérdidas de presión. El diseño documenta 112 tramos y contempla la selección de equipos, difusores y rejillas.}}
+\newcommand{\agua}{\entrada{Coordinación y modelado de un sistema de autolavado}{\href{https://github.com/dokiun/Autolavado}{Autolavado · GitHub}}{Coordiné la propuesta técnica y modelé en OpenModelica el circuito con calentador, hidrolavadora e inyector Venturi. Verifiqué balances de masa y energía y evalué presiones, caudales y temperaturas en las etapas de lavado.}}
+\newcommand{\micro}{\entrada{Transferencia de calor conjugada en microcanales}{\href{https://github.com/dokiun/Microcanal}{Microcanal · GitHub}}{Simulé en OpenFOAM el intercambio térmico entre agua y silicio con un diámetro hidráulico de referencia de 200 µm. Comparé geometrías y condiciones de flujo mediante el número de Nusselt, la fricción y las temperaturas.}}
+\newcommand{\control}{\entrada{Control de ventilación y acondicionamiento de aire}{UNAL}{Documenté la distribución del aire, la ubicación de unidades de tratamiento y los criterios de control del sistema. Revisé los niveles de ruido previstos con el criterio acústico NC.}}
+\begin{document}
+\color{ink}
+{\fontsize{23}{26}\selectfont\bfseries Julian Mateo Vargas Riveros}\par
+{\color{accent}\large\bfseries\area}\par\vspace{6pt}
+{\small Bogotá, Colombia · +57 350 761 4717 · \href{mailto:jvargasri@unal.edu.co}{jvargasri@unal.edu.co} · \href{https://www.linkedin.com/in/julian-mateo-vargas-riveros}{LinkedIn} · \href{https://dokiun.github.io}{dokiun.github.io}}\par
+{\small Disponibilidad inmediata y de tiempo completo · Licencia C1 · Disponibilidad para viajar y trabajar por turnos}\par
+\seccion{Perfil}
+\perfil\par
+\seccion{Proyectos de ingeniería}
+\proyectos
+\seccion{Experiencia académica e investigación}
+\entrada{Coordinador de equipos · Semillero GNUM-FOSSCFD, UNAL}{Oct. 2025 – actualidad}{Configuro simulaciones de flujo y transferencia de calor, verifico las mallas y las condiciones de frontera y desarrollo scripts para comparar los resultados con referencias físicas.}
+\entrada{Monitor becario · Fundamentos de Control y Análisis de Sistemas Dinámicos}{Sep. – dic. 2026}{Preparé talleres, orienté a estudiantes y evalué laboratorios de controladores analógicos con amplificadores operacionales en la Universidad Nacional de Colombia.}
+\seccion{Formación}
+\textbf{Ingeniería Mecánica · Universidad Nacional de Colombia}\hfill 2020 – 2026\par
+Materias finalizadas en diciembre de 2026. Grado previsto para abril de 2027.\par
+\textbf{Bachiller técnico en Mecatrónica} · Colegio OEA I.E.D.\hfill 2019\par
+\seccion{Herramientas, cursos e idiomas}
+\habilidades\par
+\textbf{Cursos:} Introducción al análisis de esfuerzos y deformaciones de tuberías (IDOM, 2026) y AutoCAD 2D (SENA, 40 horas, 2022).\par
+\textbf{Idiomas:} español nativo, inglés B1 (validación UNAL) y alemán B1.
+\end{document}
